@@ -94,3 +94,4 @@ least one approving review before merge. See `CONTRIBUTING.md` for the full flow
 The project follows [Semantic Versioning](https://semver.org/). The current
 version lives in `src/temp_converter/__init__.py` (`__version__`) and
 `pyproject.toml`. Tag releases as `v0.1.0`, `v0.2.0`, etc.
+
